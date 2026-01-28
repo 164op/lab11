@@ -1,0 +1,160 @@
+
+body {
+    padding-top: 56px;
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #000000 !important;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4da6ff !important;
+}
+
+.nav-link {
+    color: #b3d9ff !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #4da6ff !important;
+}
+
+.dropdown-menu {
+    background-color: #1a1a1a;
+    border: 1px solid #0066cc;
+}
+
+.dropdown-item {
+    color: #b3d9ff;
+}
+
+.dropdown-item:hover {
+    background-color: #0066cc;
+    color: white;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #000033 0%, #000066 50%, #003399 100%);
+    color: white;
+    padding: 100px 0;
+    margin-bottom: 40px;
+}
+
+.hero-section h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.content-section {
+    padding: 60px 0;
+}
+
+.bg-light {
+    background-color: #1a1a1a !important;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border: 2px solid #0066cc;
+    color: #e0e0e0;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(77, 166, 255, 0.3);
+}
+
+.card-title {
+    color: #4da6ff;
+    font-weight: bold;
+}
+.image-placeholder {
+    height: 300px;
+    background: linear-gradient(135deg, #003366 0%, #0066cc 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #0066cc;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-bottom: 2px solid #0066cc;
+}
+
+.fact-box {
+    background-color: #1a1a1a;
+    border: 2px solid #0066cc;
+    border-radius: 10px;
+    padding: 30px;
+    height: 100%;
+    transition: transform 0.3s;
+}
+
+.fact-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(77, 166, 255, 0.3);
+}
+
+.fact-box h4 {
+    color: #4da6ff;
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #000000 !important;
+    margin-top: 60px;
+}
+
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #0066cc;
+    color: white;
+    border: 2px solid #4da6ff;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.scroll-to-top:hover {
+    background-color: #4da6ff;
+    color: white;
+}
+
+h2 {
+    color: #4da6ff;
+    font-weight: bold;
+}
+
+h5 {
+    color: #4da6ff;
+}
+
+a {
+    color: #4da6ff;
+}
+
+a:hover {
+    color: #80bfff;
+}
